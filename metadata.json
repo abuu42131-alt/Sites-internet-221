@@ -1,0 +1,6 @@
+{
+  "name": "Digital Sénégal Academy - Formation Créer des Sites Web avec l'IA par Aboubacar Diallo",
+  "description": "Plateforme de formation officielle de Digital Sénégal Academy par Aboubacar Diallo. Apprenez à créer et vendre des sites internet professionnels avec l'IA sans savoir coder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
